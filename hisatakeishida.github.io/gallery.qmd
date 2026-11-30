@@ -44,6 +44,8 @@ format:
 
 ![](img/gallery-web/1785722779081.jpeg){group="gallery" fig-alt="JAMS15"}
 
+![](img/gallery-web/IMG_4843.jpg){group="gallery" fig-alt="Teams"}
+
 :::
 
 
